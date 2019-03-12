@@ -26,8 +26,8 @@ Function doci {&"c:\Program Files\Docker\Docker\Resources\bin\docker.exe" image 
 
 Vim will try and use the value of $HOME, which may not be available
 if your Windows Profile had your home directory as a mapped networked drive.
-Set `$VIM=$USERPROFILE\.vim` to fix this (make sure you create the `.vim` directory.
-You will also need to set `$VIMRUNTIME=<Vim Install Dir>` (e.g. `C:\Program Files (x86)\vim\vim80`)
+Set the Windows Environment variables `$VIM=$USERPROFILE\.vim` (make sure you create the `.vim` directory.
+and `$VIMRUNTIME=<Vim Install Dir>` (e.g. `C:\Program Files (x86)\vim\vim80`).
  
 Make sure that the installed version of vim is in the PATH before any versions installed
 by tools like Git. Use the command `get-command vim` to discover which binary is being run.
