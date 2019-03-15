@@ -31,3 +31,14 @@ and `$VIMRUNTIME=<Vim Install Dir>` (e.g. `C:\Program Files (x86)\vim\vim80`).
  
 Make sure that the installed version of vim is in the PATH before any versions installed
 by tools like Git. Use the command `get-command vim` to discover which binary is being run.
+
+## Apt package manager notes
+
+Update Debian sources
+
+```
+deb http://deb.debian.org/debian stretch main contrib non-free
+deb http://deb.debian.org/debian stretch-updates main contrib non-free
+deb http://security.debian.org/debian-security/ stretch/updates main contrib non-free
+deb http://ftp.debian.org/debian stretch-backports main contrib non-free
+```
