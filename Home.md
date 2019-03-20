@@ -22,6 +22,8 @@ Function docc {&"c:\Program Files\Docker\Docker\Resources\bin\docker.exe" contai
 Function doci {&"c:\Program Files\Docker\Docker\Resources\bin\docker.exe" image $Args}
 ```
 
+Getting network timeouts when pull images etc?  Open up Docker network settings and change DNS to a public DNS (e.g. 8.8.8.8)
+
 ## Vim related notes
 
 Vim will try and use the value of $HOME, which may not be available
