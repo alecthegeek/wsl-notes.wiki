@@ -44,3 +44,12 @@ deb http://deb.debian.org/debian stretch-updates main contrib non-free
 deb http://security.debian.org/debian-security/ stretch/updates main contrib non-free
 deb http://ftp.debian.org/debian stretch-backports main contrib non-free
 ```
+
+# Using WSLENV
+
+https://devblogs.microsoft.com/commandline/share-environment-vars-between-wsl-and-windows/
+
+# Windows Terminal
+
+Is Powershell running inside Windows Terminal? https://twitter.com/r_keith_hill/status/1142871145852440576
+ 
